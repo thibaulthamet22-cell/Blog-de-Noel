@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nouvelles du Pôle Nord</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: "Georgia", serif;
+        color: #2b2b2b;
+        background-color: #16866ceb; /* Noël doux : rouge pastel + vert clair */
+        line-height: 1.6;
+        text-align: center;
+        overflow-x: hidden;
+    }
+    h1, h2 {
+        color: #7a1a1a;
+        margin-bottom: 20px;
+    }
+    h1 { font-size: 3rem; font-weight: bold; }
+    h2 { font-size: 2rem; }
+    section {
+        padding: 60px 20px;
+        max-width: 1000px;
+        margin: auto;
+        position: relative;
+    }
+    img {
+        max-width: 90%;
+        border-radius: 12px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        margin: 20px 0;
+    }
+    audio { margin-top: 20px; outline: none; }
+    nav {
+        position: sticky;
+        top: 0;
+        background: rgba(255, 255, 255, 0.9);
+        backdrop-filter: blur(6px);
+        padding: 10px 0;
+        z-index: 1000;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    nav a {
+        margin: 0 15px;
+        text-decoration: none;
+        font-weight: bold;
+        color: #7a1a1a;
+        font-size: 1.1rem;
+        transition: 0.3s;
+    }
+    nav a:hover { color: #b02424; }
+    .fade-in { opacity: 0; animation: fadeIn 1.5s ease-in forwards; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+    .snowflake {
+        position: fixed;
+        top: -10px;
+        z-index: 1000;
+        user-select: none;
+        pointer-events: none;
+        color: white;
+        font-size: 1rem;
+        animation-name: fall;
+        animation-duration: 10s;
+        animation-iteration-count: infinite;
+        animation-timing-function: linear;
+    }
+    @keyframes fall {
+        0% { transform: translateY(-10px); }
+        100% { transform: translateY(110vh); }
+    }
+    .conte p { text-align: left; max-width: 900px; margin: 20px auto; }
+</style>
+</head>
+<body>
+
+<!-- NEIGE -->
+<script>
+const snowCount=50;
+for(let i=0;i<snowCount;i++){
+    const snow=document.createElement('div');
+    snow.classList.add('snowflake');
+    snow.style.left=Math.random()*window.innerWidth+'px';
+    snow.style.fontSize=(Math.random()*10+10)+'px';
+    snow.style.animationDuration=(Math.random()*5+5)+'s';
+    snow.style.opacity=Math.random();
+    snow.textContent='❄';
+    document.body.appendChild(snow);
+}
+</script>
+
+<!-- MENU -->
+<nav>
+    <a href="#intro">Accueil</a>
+    <a href="#village">Village</a>
+    <a href="#dessin1">Dessin</a>
+    <a href="#cadeaux">Cadeaux</a>
+    <a href="#Compte à rebours">Compte à rebours</a>
+    <a href="#conte">Conte</a>
+    <a href="#recette">Recette</a>
+    <a href="#lutins">Lutins</a>
+    <a href="#puzzle">Puzzle</a>
+</nav>
+
+<!-- INTRO -->
+<section id="intro" class="fade-in">
+<h1>Nouvelles du Pôle Nord</h1>
+<h2>Bienvenue sur le site du Père Noël</h2>
+<p>Suivez nos aventures et préparatifs chaque semaine. Appuie sur <strong>play</strong> pour la playlist du Père Noël.</p>
+<audio controls>
+<source src="dl.mp3" type="audio/mpeg">
+Votre navigateur ne supporte pas l'audio.
+</audio>
+<img src="https://img.pikbest.com/origin/09/33/24/47ipIkbEsTjHD.jpg!bw700" alt="">
+</section>
+
+<!-- VILLAGE -->
+<section id="village" class="fade-in">
+<h2>Notre Village</h2>
+<img src="https://files.imagetourl.net/uploads/1763501867785-ba8f03cf-38e0-4bb3-9206-fa74cceed250.jpeg" alt="">
+<p><h3><em>Voici la vue sur la patinoire qui se trouve à quelques pas de notre chalet.</em></h3></p>
+</section>
+
+<!-- DESSIN 1 -->
+<section id="dessin1" class="fade-in">
+<img src="https://files.imagetourl.net/uploads/1763504602854-e51e8c7b-7551-49b3-9b3d-2ebccc7ba051.jpeg" alt="">
+<p><h3><em>L'Ours Polaire a éternué sur le gâteau d'anniversaire de son cousin. Quel maladroit !</em></h3></p>
+</section>
+
+<!-- CADEAUX -->
+<section id="cadeaux" class="fade-in">
+<h2>Cadeaux de Noël</h2>
+
+<img src="https://files.imagetourl.net/uploads/1763714577999-bda18131-117e-4259-86eb-4306505083e7.jpeg" alt="">
+<p><h3><em>L'Ours Polaire a surfé sur les peluches !</em></h3></p>
+</section>
+
+<!-- Compte à rebours -->
+<section id="Compte à rebours" class="fade-in">
+<h2>Compte à rebours de Noël</h2>
+
+<img src="https://media.istockphoto.com/id/1443243718/fr/photo/coffrets-cadeaux-et-calendrier-de-d%C3%A9cembre-sur-table-en-bois-concept-du-lendemain-de-no%C3%ABl.jpg?s=612x612&w=0&k=20&c=Y_FPljLnsqw7Gb1nXD2-FPHD2gGFnXq4an5oNoVnw9I=" width="900" height="600" border="2px" alt="">
+<p>
+    <a  href="https://www.portablenorthpole.com/fr/combien-de-jours-avant-noel"> 
+
+    <em><br> <font size="5" face="Georgia, Arial" color="maroon">Cliquez sur ce lien pour accéder au compte à rebours de Noël</font></em></a> </p>
+
+
+<!-- CONTE -->
+<section id="conte" class="fade-in conte">
+<h1>Conte de Noël</h1>
+<h2>La Chouette de Givre et le Petit Renard Rouge</h2>
+<p><em>Dans la grande forêt argentée, à quelques jours de Noël, la neige tombait en silence, comme si chaque flocon avait un secret à chuchoter. La lune, ronde et brillante, éclairait les bois d’une lumière douce, presque magique.</em></p>
+<p><em>Au sommet d’un vieux chêne, une chouette blanche nommée Lunelle observait la nuit. Ses yeux d’or brillaient comme deux petites lanternes. Lunelle connaissait les chemins de la forêt mieux que personne, mais ce soir-là, elle se sentait étrangement seule. Le vent fredonnait des chansons froides, et les branches craquaient sous la neige.</em></p>
+<p><em>C’est alors qu’elle aperçut une petite silhouette se faufilant entre les arbres : un jeune renard roux, au museau vif et à la queue touffue, qui se déplaçait avec la grâce d’une flamme dans la nuit. Il s’appelait Flambois. Flambois cherchait un abri pour la nuit, mais la neige était si profonde qu’il ne reconnaissait plus les sentiers. Il leva la tête, aperçut Lunelle, et lui demanda : — « Chouette des neiges, pourrais-tu m’aider ? Je me suis perdu… » Lunelle hocha doucement la tête. — « Viens, petit renard. Je connais la forêt. Suis ma lumière. » Elle déploya ses ailes et glissa dans le ciel comme un flocon géant. Flambois trottina en dessous, ses pattes laissant un fil de pas minuscules derrière lui.</em></p>
+<p><em>Chemin faisant, Lunelle guidait Flambois : par-dessus la colline des Sapins Chantants, au bord du ruisseau Gelé qui tintait comme un carillon, et à travers la clairière des Étoiles Tombées, où la neige brillait de mille feux. Mais bientôt, un vent froid se leva, si soudain que Lunelle perdit un peu d’équilibre. Une rafale la fit chanceler, et elle se posa au sol, tremblante, ses ailes glacées. Flambois accourut. — « Tu as froid… Attends, je peux t’aider. » Il s’enroula contre elle, sa fourrure chaude comme un petit feu. Avec douceur, il frotta son museau contre les plumes glacées. Lunelle se sentit réconfortée.</em></p>
+<p><em>Ensemble, ils reprirent leur route. Et soudain, entre les arbres, une lueur tiède apparut : une petite cabane décorée de lanternes, d’où s’échappait une odeur de bois chaud et de biscuits. — « C’est ici ? » demanda Flambois. — « Oui. La maison des Animaux Voyageurs. Tu y seras en sécurité. » Flambois sauta de joie. Mais juste avant d’entrer, il se retourna vers Lunelle. — « Tu reviendras me voir ? » La chouette sourit de ses grands yeux d’or. — « Je reviendrai. Nos chemins se sont trouvés, Flambois. Et parfois, les chemins qui se trouvent ne se séparent plus vraiment. »</em></p>
+<p><em>Un dernier flocon descendit du ciel et se posa sur son aile. Elle s’envola alors dans la nuit, laissant derrière elle une trace de lumière, comme une étoile filante. Flambois, blotti dans la cabane, sentit une chaleur au fond de son cœur. Celle d’une amitié née sous les neiges de Noël, une amitié qui brillait aussi fort qu’une étoile.</em></p>
+<p><em>Et depuis ce soir-là… On raconte que chaque hiver, lorsque la neige commence à chanter et que la lune s’arrondit comme un grand sourire argenté, Lunelle la chouette et Flambois le renard se retrouvent. Elle, pour montrer la voie. Lui, pour offrir sa chaleur. Tous deux, pour se rappeler que les plus beaux cadeaux ne sont pas sous un sapin… Mais dans les cœurs qui se rencontrent.</em></p>
+<img src="https://image2url.com/images/1764017258724-d52aa6df-ef5a-487a-a239-c00e9130d595.jpeg" alt="">
+</section>
+
+<!-- RECETTE -->
+<section id="recette" class="fade-in">
+<h2>Recette de Gâteaux de Noël au chocolat</h2>
+<img src="https://image2url.com/images/1764190297678-d9ddf4e5-7f76-45ef-abe3-3a446d6c064c.jpeg" alt="">
+<p><h3><em>Voici une recette très chère à Mère-Noël et moi-même, que nous aimons préparer en cette période.</em></h3></p>
+</section>
+
+<!-- LUTINS -->
+<section id="lutins" class="fade-in">
+<img src="https://image2url.com/images/1764191389266-92643093-54f6-42f1-8f2a-6d27b8703163.jpeg" alt="">
+<h3><em>Regardez les lutins qui s'attellent aux préparatifs des cadeaux !</em></h3>
+</section>
+
+
+<!-- Puzzle -->
+<section id="Puzzle" class="fade-in">
+<section id="puzzle" style="padding:60px 20px; max-width:1000px; margin:auto; text-align:center;">
+    <h2>Puzzle de Noël 🎄</h2>
+    <p>Reconstituez l'image du village du Père Noël !</p>
+
+    <div id="puzzle-container" style="display:grid; grid-template-columns:repeat(3, 150px); grid-gap:5px; justify-content:center; margin:auto;">
+        <!-- Les pièces seront générées par JS -->
+    </div>
+
+    <button onclick="shufflePuzzle()" style="margin-top:20px; padding:10px 20px; font-size:1rem; background:#7a1a1a; color:white; border:none; border-radius:8px; cursor:pointer;">Mélanger</button>
+</section>
+
+<script>
+const puzzleSize = 3; // 3x3
+const container = document.getElementById("puzzle-container");
+let pieces = [];
+
+// Créer les pièces
+for(let i=0; i<puzzleSize*puzzleSize; i++){
+    const piece = document.createElement("div");
+    piece.classList.add("piece");
+    piece.style.width = "150px";
+    piece.style.height = "150px";
+    piece.style.backgroundImage = "url('https://img.pikbest.com/origin/09/33/24/47ipIkbEsTjHD.jpg!bw700')";
+    piece.style.backgroundSize = "450px 450px"; // 3x3*150px
+    const row = Math.floor(i / puzzleSize);
+    const col = i % puzzleSize;
+    piece.dataset.correctIndex = i;
+    piece.dataset.currentIndex = i;
+    piece.style.backgroundPosition = `-${col*150}px -${row*150}px`;
+    piece.style.border = "1px solid #ddd";
+    piece.style.cursor = "pointer";
+    piece.draggable = true;
+    container.appendChild(piece);
+    pieces.push(piece);
+}
+
+// Drag & Drop
+let dragged = null;
+pieces.forEach(p => {
+    p.addEventListener("dragstart", e => { dragged = p; });
+    p.addEventListener("dragover", e => e.preventDefault());
+    p.addEventListener("drop", e => {
+        e.preventDefault();
+        if(dragged && dragged !== p){
+            // Swap positions
+            const tempIndex = dragged.dataset.currentIndex;
+            dragged.dataset.currentIndex = p.dataset.currentIndex;
+            p.dataset.currentIndex = tempIndex;
+
+            const tempBG = dragged.style.backgroundPosition;
+            dragged.style.backgroundPosition = p.style.backgroundPosition;
+            p.style.backgroundPosition = tempBG;
+
+            checkWin();
+        }
+    });
+});
+
+// Mélanger
+function shufflePuzzle(){
+    for(let i=pieces.length-1; i>0; i--){
+        const j = Math.floor(Math.random()*(i+1));
+        const tempBG = pieces[i].style.backgroundPosition;
+        const tempIndex = pieces[i].dataset.currentIndex;
+
+        pieces[i].style.backgroundPosition = pieces[j].style.backgroundPosition;
+        pieces[i].dataset.currentIndex = pieces[j].dataset.currentIndex;
+
+        pieces[j].style.backgroundPosition = tempBG;
+        pieces[j].dataset.currentIndex = tempIndex;
+    }
+}
+
+function checkWin(){
+    const win = pieces.every(p => p.dataset.currentIndex === p.dataset.correctIndex);
+    if(win) alert("🎉 Bravo ! Vous avez reconstitué le puzzle !");
+}
+
+// Mélange initial
+shufflePuzzle();
+</script>
+
+</body>
+</html>
